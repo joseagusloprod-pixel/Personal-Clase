@@ -1,0 +1,15 @@
+C:\Users\Trending Pc\Desktop\Clase\Programacion IA\Ejercicios\ejercicio 3 raro\ejercicio 3 raro\bin\Debug\net10.0\ejercicio 3 raro.exe
+C:\Users\Trending Pc\Desktop\Clase\Programacion IA\Ejercicios\ejercicio 3 raro\ejercicio 3 raro\bin\Debug\net10.0\ejercicio 3 raro.deps.json
+C:\Users\Trending Pc\Desktop\Clase\Programacion IA\Ejercicios\ejercicio 3 raro\ejercicio 3 raro\bin\Debug\net10.0\ejercicio 3 raro.runtimeconfig.json
+C:\Users\Trending Pc\Desktop\Clase\Programacion IA\Ejercicios\ejercicio 3 raro\ejercicio 3 raro\bin\Debug\net10.0\ejercicio 3 raro.dll
+C:\Users\Trending Pc\Desktop\Clase\Programacion IA\Ejercicios\ejercicio 3 raro\ejercicio 3 raro\bin\Debug\net10.0\ejercicio 3 raro.pdb
+C:\Users\Trending Pc\Desktop\Clase\Programacion IA\Ejercicios\ejercicio 3 raro\ejercicio 3 raro\obj\Debug\net10.0\ejercicio 3 raro.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Trending Pc\Desktop\Clase\Programacion IA\Ejercicios\ejercicio 3 raro\ejercicio 3 raro\obj\Debug\net10.0\ejercicio 3 raro.AssemblyInfoInputs.cache
+C:\Users\Trending Pc\Desktop\Clase\Programacion IA\Ejercicios\ejercicio 3 raro\ejercicio 3 raro\obj\Debug\net10.0\ejercicio 3 raro.AssemblyInfo.cs
+C:\Users\Trending Pc\Desktop\Clase\Programacion IA\Ejercicios\ejercicio 3 raro\ejercicio 3 raro\obj\Debug\net10.0\ejercicio 3 raro.csproj.CoreCompileInputs.cache
+C:\Users\Trending Pc\Desktop\Clase\Programacion IA\Ejercicios\ejercicio 3 raro\ejercicio 3 raro\obj\Debug\net10.0\ejercicio 3 raro.dll
+C:\Users\Trending Pc\Desktop\Clase\Programacion IA\Ejercicios\ejercicio 3 raro\ejercicio 3 raro\obj\Debug\net10.0\refint\ejercicio 3 raro.dll
+C:\Users\Trending Pc\Desktop\Clase\Programacion IA\Ejercicios\ejercicio 3 raro\ejercicio 3 raro\obj\Debug\net10.0\ejercicio 3 raro.pdb
+C:\Users\Trending Pc\Desktop\Clase\Programacion IA\Ejercicios\ejercicio 3 raro\ejercicio 3 raro\obj\Debug\net10.0\ejercicio 3 raro.genruntimeconfig.cache
+C:\Users\Trending Pc\Desktop\Clase\Programacion IA\Ejercicios\ejercicio 3 raro\ejercicio 3 raro\obj\Debug\net10.0\ref\ejercicio 3 raro.dll
+C:\Users\Trending Pc\Desktop\Clase\Programacion IA\Ejercicios\ejercicio 3 raro\ejercicio 3 raro\obj\Debug\net10.0\ejercici.659884AA.Up2Date

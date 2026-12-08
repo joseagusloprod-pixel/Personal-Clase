@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Trending Pc\\Desktop\\Clase\\Programacion IA\\Ejercicios\\ejercicio 3 raro\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{02CCA7E4-E8A2-40B2-A9D4-03D33CDDBBF9}|ejercicio 3 raro\\ejercicio 3 raro.csproj|c:\\users\\trending pc\\desktop\\clase\\programacion ia\\ejercicios\\ejercicio 3 raro\\ejercicio 3 raro\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02CCA7E4-E8A2-40B2-A9D4-03D33CDDBBF9}|ejercicio 3 raro\\ejercicio 3 raro.csproj|solutionrelative:ejercicio 3 raro\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Trending Pc\\Desktop\\Clase\\Programacion IA\\Ejercicios\\ejercicio 3 raro\\ejercicio 3 raro\\Program.cs",
+              "RelativeDocumentMoniker": "ejercicio 3 raro\\Program.cs",
+              "ToolTip": "C:\\Users\\Trending Pc\\Desktop\\Clase\\Programacion IA\\Ejercicios\\ejercicio 3 raro\\ejercicio 3 raro\\Program.cs",
+              "RelativeToolTip": "ejercicio 3 raro\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-26T19:32:37.802Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
