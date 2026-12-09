@@ -3,6 +3,7 @@ using UnityEngine;
 public class PowerUp_Controller : MonoBehaviour
 {
     public int puntos = 10;
+    public AudioClip powerupSfx;
 
     DatosJuego gameManager;
 

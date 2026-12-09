@@ -16,6 +16,8 @@ public class PlayerMovement : MonoBehaviour
 
     private bool vulnerable;
 
+    public AudioClip saltoSfx, vidaSfx;
+
     void Awake()
     {
         rb = GetComponent<Rigidbody2D>();

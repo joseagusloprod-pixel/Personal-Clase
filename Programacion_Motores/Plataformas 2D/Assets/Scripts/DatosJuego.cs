@@ -28,4 +28,9 @@ public class DatosJuego : MonoBehaviour
     {
         Debug.Log("Fin del juego");
     }
+
+    public void GanarJuego()
+    {
+        Debug.Log("Has ganado el juego");
+    }
 }
