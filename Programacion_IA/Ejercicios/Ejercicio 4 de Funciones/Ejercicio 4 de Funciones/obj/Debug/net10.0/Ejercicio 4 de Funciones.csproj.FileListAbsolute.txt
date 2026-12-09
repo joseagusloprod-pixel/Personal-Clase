@@ -1,0 +1,15 @@
+C:\Users\mañana\Documents\Curso\Programacion IA\Ejercicios\Ejercicio 4 de Funciones\Ejercicio 4 de Funciones\bin\Debug\net10.0\Ejercicio 4 de Funciones.exe
+C:\Users\mañana\Documents\Curso\Programacion IA\Ejercicios\Ejercicio 4 de Funciones\Ejercicio 4 de Funciones\bin\Debug\net10.0\Ejercicio 4 de Funciones.deps.json
+C:\Users\mañana\Documents\Curso\Programacion IA\Ejercicios\Ejercicio 4 de Funciones\Ejercicio 4 de Funciones\bin\Debug\net10.0\Ejercicio 4 de Funciones.runtimeconfig.json
+C:\Users\mañana\Documents\Curso\Programacion IA\Ejercicios\Ejercicio 4 de Funciones\Ejercicio 4 de Funciones\bin\Debug\net10.0\Ejercicio 4 de Funciones.dll
+C:\Users\mañana\Documents\Curso\Programacion IA\Ejercicios\Ejercicio 4 de Funciones\Ejercicio 4 de Funciones\bin\Debug\net10.0\Ejercicio 4 de Funciones.pdb
+C:\Users\mañana\Documents\Curso\Programacion IA\Ejercicios\Ejercicio 4 de Funciones\Ejercicio 4 de Funciones\obj\Debug\net10.0\Ejercicio 4 de Funciones.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mañana\Documents\Curso\Programacion IA\Ejercicios\Ejercicio 4 de Funciones\Ejercicio 4 de Funciones\obj\Debug\net10.0\Ejercicio 4 de Funciones.AssemblyInfoInputs.cache
+C:\Users\mañana\Documents\Curso\Programacion IA\Ejercicios\Ejercicio 4 de Funciones\Ejercicio 4 de Funciones\obj\Debug\net10.0\Ejercicio 4 de Funciones.AssemblyInfo.cs
+C:\Users\mañana\Documents\Curso\Programacion IA\Ejercicios\Ejercicio 4 de Funciones\Ejercicio 4 de Funciones\obj\Debug\net10.0\Ejercicio 4 de Funciones.csproj.CoreCompileInputs.cache
+C:\Users\mañana\Documents\Curso\Programacion IA\Ejercicios\Ejercicio 4 de Funciones\Ejercicio 4 de Funciones\obj\Debug\net10.0\Ejercicio 4 de Funciones.dll
+C:\Users\mañana\Documents\Curso\Programacion IA\Ejercicios\Ejercicio 4 de Funciones\Ejercicio 4 de Funciones\obj\Debug\net10.0\refint\Ejercicio 4 de Funciones.dll
+C:\Users\mañana\Documents\Curso\Programacion IA\Ejercicios\Ejercicio 4 de Funciones\Ejercicio 4 de Funciones\obj\Debug\net10.0\Ejercicio 4 de Funciones.pdb
+C:\Users\mañana\Documents\Curso\Programacion IA\Ejercicios\Ejercicio 4 de Funciones\Ejercicio 4 de Funciones\obj\Debug\net10.0\Ejercicio 4 de Funciones.genruntimeconfig.cache
+C:\Users\mañana\Documents\Curso\Programacion IA\Ejercicios\Ejercicio 4 de Funciones\Ejercicio 4 de Funciones\obj\Debug\net10.0\ref\Ejercicio 4 de Funciones.dll
+C:\Users\mañana\Documents\Curso\Programacion IA\Ejercicios\Ejercicio 4 de Funciones\Ejercicio 4 de Funciones\obj\Debug\net10.0\Ejercici.DE1692C6.Up2Date

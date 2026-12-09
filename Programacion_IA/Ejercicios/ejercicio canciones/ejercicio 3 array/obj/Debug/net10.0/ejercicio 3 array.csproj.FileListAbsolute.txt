@@ -1,0 +1,30 @@
+C:\Users\mañana\Documents\Curso\Programacion IA\Ejercicios\ejercicio 3 array\ejercicio 3 array\bin\Debug\net10.0\ejercicio 3 array.exe
+C:\Users\mañana\Documents\Curso\Programacion IA\Ejercicios\ejercicio 3 array\ejercicio 3 array\bin\Debug\net10.0\ejercicio 3 array.deps.json
+C:\Users\mañana\Documents\Curso\Programacion IA\Ejercicios\ejercicio 3 array\ejercicio 3 array\bin\Debug\net10.0\ejercicio 3 array.runtimeconfig.json
+C:\Users\mañana\Documents\Curso\Programacion IA\Ejercicios\ejercicio 3 array\ejercicio 3 array\bin\Debug\net10.0\ejercicio 3 array.dll
+C:\Users\mañana\Documents\Curso\Programacion IA\Ejercicios\ejercicio 3 array\ejercicio 3 array\bin\Debug\net10.0\ejercicio 3 array.pdb
+C:\Users\mañana\Documents\Curso\Programacion IA\Ejercicios\ejercicio 3 array\ejercicio 3 array\obj\Debug\net10.0\ejercicio 3 array.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mañana\Documents\Curso\Programacion IA\Ejercicios\ejercicio 3 array\ejercicio 3 array\obj\Debug\net10.0\ejercicio 3 array.AssemblyInfoInputs.cache
+C:\Users\mañana\Documents\Curso\Programacion IA\Ejercicios\ejercicio 3 array\ejercicio 3 array\obj\Debug\net10.0\ejercicio 3 array.AssemblyInfo.cs
+C:\Users\mañana\Documents\Curso\Programacion IA\Ejercicios\ejercicio 3 array\ejercicio 3 array\obj\Debug\net10.0\ejercicio 3 array.csproj.CoreCompileInputs.cache
+C:\Users\mañana\Documents\Curso\Programacion IA\Ejercicios\ejercicio 3 array\ejercicio 3 array\obj\Debug\net10.0\ejercicio 3 array.dll
+C:\Users\mañana\Documents\Curso\Programacion IA\Ejercicios\ejercicio 3 array\ejercicio 3 array\obj\Debug\net10.0\refint\ejercicio 3 array.dll
+C:\Users\mañana\Documents\Curso\Programacion IA\Ejercicios\ejercicio 3 array\ejercicio 3 array\obj\Debug\net10.0\ejercicio 3 array.pdb
+C:\Users\mañana\Documents\Curso\Programacion IA\Ejercicios\ejercicio 3 array\ejercicio 3 array\obj\Debug\net10.0\ejercicio 3 array.genruntimeconfig.cache
+C:\Users\mañana\Documents\Curso\Programacion IA\Ejercicios\ejercicio 3 array\ejercicio 3 array\obj\Debug\net10.0\ref\ejercicio 3 array.dll
+C:\Users\mañana\Documents\Curso\Programacion IA\Ejercicios\ejercicio 3 array\ejercicio 3 array\obj\Debug\net10.0\ejercici.06727909.Up2Date
+C:\Users\mañana\Documents\Curso\Programacion IA\Ejercicios\ejercicio canciones\ejercicio 3 array\bin\Debug\net10.0\ejercicio 3 array.exe
+C:\Users\mañana\Documents\Curso\Programacion IA\Ejercicios\ejercicio canciones\ejercicio 3 array\bin\Debug\net10.0\ejercicio 3 array.deps.json
+C:\Users\mañana\Documents\Curso\Programacion IA\Ejercicios\ejercicio canciones\ejercicio 3 array\bin\Debug\net10.0\ejercicio 3 array.runtimeconfig.json
+C:\Users\mañana\Documents\Curso\Programacion IA\Ejercicios\ejercicio canciones\ejercicio 3 array\bin\Debug\net10.0\ejercicio 3 array.dll
+C:\Users\mañana\Documents\Curso\Programacion IA\Ejercicios\ejercicio canciones\ejercicio 3 array\bin\Debug\net10.0\ejercicio 3 array.pdb
+C:\Users\mañana\Documents\Curso\Programacion IA\Ejercicios\ejercicio canciones\ejercicio 3 array\obj\Debug\net10.0\ejercicio 3 array.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mañana\Documents\Curso\Programacion IA\Ejercicios\ejercicio canciones\ejercicio 3 array\obj\Debug\net10.0\ejercicio 3 array.AssemblyInfoInputs.cache
+C:\Users\mañana\Documents\Curso\Programacion IA\Ejercicios\ejercicio canciones\ejercicio 3 array\obj\Debug\net10.0\ejercicio 3 array.AssemblyInfo.cs
+C:\Users\mañana\Documents\Curso\Programacion IA\Ejercicios\ejercicio canciones\ejercicio 3 array\obj\Debug\net10.0\ejercicio 3 array.csproj.CoreCompileInputs.cache
+C:\Users\mañana\Documents\Curso\Programacion IA\Ejercicios\ejercicio canciones\ejercicio 3 array\obj\Debug\net10.0\ejercicio 3 array.dll
+C:\Users\mañana\Documents\Curso\Programacion IA\Ejercicios\ejercicio canciones\ejercicio 3 array\obj\Debug\net10.0\refint\ejercicio 3 array.dll
+C:\Users\mañana\Documents\Curso\Programacion IA\Ejercicios\ejercicio canciones\ejercicio 3 array\obj\Debug\net10.0\ejercicio 3 array.pdb
+C:\Users\mañana\Documents\Curso\Programacion IA\Ejercicios\ejercicio canciones\ejercicio 3 array\obj\Debug\net10.0\ejercicio 3 array.genruntimeconfig.cache
+C:\Users\mañana\Documents\Curso\Programacion IA\Ejercicios\ejercicio canciones\ejercicio 3 array\obj\Debug\net10.0\ref\ejercicio 3 array.dll
+C:\Users\mañana\Documents\Curso\Programacion IA\Ejercicios\ejercicio canciones\ejercicio 3 array\obj\Debug\net10.0\ejercici.06727909.Up2Date
