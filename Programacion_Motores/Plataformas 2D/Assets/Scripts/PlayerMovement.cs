@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.SceneManagement;
 
 public class PlayerMovement : MonoBehaviour
 {
@@ -70,6 +71,7 @@ public class PlayerMovement : MonoBehaviour
                     Vector2.up * fuerzaSalto,
                     ForceMode2D.Impulse
                 );
+                AudioManager.Instance.PlayJump();
             }
 
             saltoPulsado = false;
@@ -130,6 +132,8 @@ public class PlayerMovement : MonoBehaviour
         {
             vulnerable = false;
             gameManager.numVidas--;
+            gameManager.ActualizarVidasHUD();
+            AudioManager.Instance.PlayHit();
 
             if (gameManager.numVidas <= 0) gameManager.FinJuego();
             Invoke("HacerVulnerable", 1f);
@@ -142,4 +146,16 @@ public class PlayerMovement : MonoBehaviour
         vulnerable = true;
         sprite.color = Color.white;
     }
+
+    // Detecta colisiones con la meta y lleva a la escena FinNivel
+    void OnTriggerEnter2D(Collider2D collision)
+    {
+        if (collision.CompareTag("Meta"))
+        {
+            gameManager.FinJuego();
+            SceneManager.LoadScene("Ganar");
+        }
+    }
+
+
 }

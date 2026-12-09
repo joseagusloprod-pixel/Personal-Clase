@@ -13,12 +13,14 @@ public class PowerUp_Controller : MonoBehaviour
         gameManager = GameObject.FindAnyObjectByType<DatosJuego>();
     }
 
-    // Detecta la colisión con el jugador, suma puntos y destruye el power-up
+    // Detecta la colisión con el jugador, suma puntos, actualiza el HUD y destruye el power-up
     private void OnTriggerEnter2D(Collider2D collision)
     {
         if (collision.CompareTag("Player"))
         {
+            AudioManager.Instance.PlayRecogible();
             gameManager.IncrementarPuntos(puntos);
+            gameManager.RecogerPowerup();
             Destroy(gameObject);
         }
     }

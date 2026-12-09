@@ -5,7 +5,7 @@ public class BotonesControl : MonoBehaviour
 {
     public void OnBotonJugar()
     {
-        SceneManager.LoadScene("Nivel1");
+        SceneManager.LoadScene("Level 1");
     }
 
     public void OnBotonSalir()
@@ -15,6 +15,12 @@ public class BotonesControl : MonoBehaviour
 
     public void OnBotonCréditos()
     {
-        //
+        SceneManager.LoadScene("Credits");
     }
+
+    public void OnBotonMenu()
+    {
+        SceneManager.LoadScene("Menu");
+    }
+
 }

@@ -19,9 +19,10 @@ public class HUDController : MonoBehaviour
         textoTiempo.text = "Tiempo: " + minutos + ":" + segundos.ToString("00");
     }
 
-    public void setPowerupsTexto(int powerups)
+    // Muestra los power-ups recogidos sobre el total del nivel
+    public void setPowerupsTexto(int recogidos, int total)
     {
-        textoPowerups.text = "Power-ups: " + powerups;
+        textoPowerups.text = "Power-ups: " + recogidos + "/" + total;
     }
 
 
