@@ -141,6 +141,15 @@ public class PlayerMovement : MonoBehaviour
         }
     }
 
+    // Muerte instantánea (zonas de muerte): ignora la invulnerabilidad y las vidas restantes
+    public void Morir()
+    {
+        gameManager.numVidas = 0;
+        gameManager.ActualizarVidasHUD();
+        AudioManager.Instance.PlayHit();
+        gameManager.FinJuego();
+    }
+
     private void HacerVulnerable()
     {
         vulnerable = true;

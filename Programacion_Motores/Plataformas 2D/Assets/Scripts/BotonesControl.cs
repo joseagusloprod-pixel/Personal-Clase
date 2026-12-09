@@ -23,4 +23,8 @@ public class BotonesControl : MonoBehaviour
         SceneManager.LoadScene("Menu");
     }
 
+    public void OnBotonNext()
+    {
+        SceneManager.LoadScene("Level2");
+    }
 }
